@@ -1,0 +1,30 @@
+# YouTube Research Automation Tool - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies for YouTube transcript extraction
+youtube-transcript-api>=1.2.0
+
+# OpenAI for AI-powered content analysis (optional)
+openai>=1.0.0
+
+# Web scraping and data processing
+requests>=2.28.0
+beautifulsoup4>=4.12.0
+
+# Data processing and utilities
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Python utilities
+pathlib2>=2.3.0
+python-dotenv>=1.0.0
+
+# Optional: Google Services integration
+google-api-python-client>=2.0.0
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.2.0
+
+# Development and testing (optional)
+pytest>=7.0.0
+pytest-asyncio>=0.21.0

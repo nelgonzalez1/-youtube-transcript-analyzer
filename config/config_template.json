@@ -1,0 +1,40 @@
+{
+  "openai_api_key": "sk-your-openai-api-key-here",
+  "google_creds_path": null,
+  "output_directory": "./research_output",
+  "focus_topics": [
+    "Technology",
+    "Programming", 
+    "AI & Machine Learning",
+    "Software Development",
+    "Web Development",
+    "Data Science",
+    "Cybersecurity",
+    "Cloud Computing",
+    "DevOps",
+    "Mobile Development",
+    "UI/UX Design",
+    "Business & Entrepreneurship",
+    "Education & Tutorials",
+    "Science & Research"
+  ],
+  "languages": ["es", "en"],
+  "max_videos_per_batch": 10,
+  "google_drive_folder_id": null,
+  "openai_model": "gpt-4o-mini",
+  "include_timestamps": true,
+  "max_transcript_chars": 12000,
+  "rate_limit_delay": 2,
+  "retry_attempts": 3,
+  "features": {
+    "generate_ai_summary": true,
+    "export_full_transcript": true,
+    "transcript_only_mode": false,
+    "include_timestamp_transcript": true
+  },
+  "output": {
+    "language": "en",
+    "formats": ["markdown", "json"],
+    "separate_transcript_file": true
+  }
+}

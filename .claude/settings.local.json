@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash:*)",
+      "Bash(where python)",
+      "Bash(py --version)",
+      "Read(/C:\\c/**)",
+      "Bash(dir:*)",
+      "Read(/C:\\c/**)",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe --version)",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe -m pip install -r requirements.txt)",
+      "Bash(cp:*)",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe -c \"\nimport json\nwith open(''config.json'') as f:\n    config = json.load(f)\nprint(''✅ Configuration loaded'')\nprint(f''OpenAI: {\"\"✅\"\" if config.get(\"\"openai_api_key\"\") else \"\"❌\"\"}'')\")",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe -c \"\nimport json\nwith open(''config.json'') as f:\n    config = json.load(f)\nprint(''Configuration loaded successfully'')\nprint(''OpenAI API key:'', ''Set'' if config.get(''openai_api_key'') else ''Not set'')\")",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe youtube_research_automation.py --help)",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe -c \"\nfrom youtube_transcript_api import YouTubeTranscriptApi\ntry:\n    transcript = YouTubeTranscriptApi.get_transcript(''xOO8Wt_i72s'')\n    print(''✓ Transcript fetched successfully'')\n    print(f''First entry: {transcript[0]}'')\nexcept Exception as e:\n    print(f''Error: {e}'')\")",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe -c \"\nfrom youtube_transcript_api import YouTubeTranscriptApi\ntry:\n    transcript = YouTubeTranscriptApi.list(''xOO8Wt_i72s'')\n    print(''✓ Transcript fetched successfully'')\n    print(f''Available: {len(transcript)} items'')\n    if transcript:\n        print(f''First entry: {transcript[0]}'')\nexcept Exception as e:\n    print(f''Error: {e}'')\")",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe -c \"\nimport youtube_transcript_api\nprint(''API version:'', getattr(youtube_transcript_api, ''__version__'', ''unknown''))\nhelp(youtube_transcript_api.YouTubeTranscriptApi.list)\")",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe -c \"\nfrom youtube_transcript_api import YouTubeTranscriptApi\ntry:\n    ytt_api = YouTubeTranscriptApi()\n    transcript_list = ytt_api.list(''xOO8Wt_i72s'')\n    print(''✓ Transcript list fetched successfully'')\n    \n    # Try to get English transcript\n    transcript = transcript_list.find_transcript([''en''])\n    data = transcript.fetch()\n    print(f''✓ Got {len(data)} transcript entries'')\n    print(f''First few entries: {data[:2]}'')\n    \n    # Get full text\n    full_text = '' ''.join([item[''text''] for item in data])\n    print(f''✓ Full text length: {len(full_text)} characters'')\n    print(f''Preview: {full_text[:200]}...'')\n    \nexcept Exception as e:\n    print(f''Error: {e}'')\n    import traceback\n    traceback.print_exc()\")",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe -c \"\nfrom youtube_transcript_api import YouTubeTranscriptApi\ntry:\n    ytt_api = YouTubeTranscriptApi()\n    transcript_list = ytt_api.list(''xOO8Wt_i72s'')\n    print(''SUCCESS: Transcript list fetched'')\n    \n    # Try to get English transcript\n    transcript = transcript_list.find_transcript([''en''])\n    data = transcript.fetch()\n    print(f''SUCCESS: Got {len(data)} transcript entries'')\n    \n    # Get full text preview\n    full_text = '' ''.join([item[''text''] for item in data])\n    print(f''SUCCESS: Full text length: {len(full_text)} characters'')\n    print(f''PREVIEW: {full_text[:100]}...'')\n    \nexcept Exception as e:\n    print(f''ERROR: {e}'')\n    import traceback\n    traceback.print_exc()\")",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe -c \"\nfrom youtube_transcript_api import YouTubeTranscriptApi\ntry:\n    ytt_api = YouTubeTranscriptApi()\n    transcript_list = ytt_api.list(''xOO8Wt_i72s'')\n    print(''SUCCESS: Transcript list fetched'')\n    \n    # Try to get English transcript\n    transcript = transcript_list.find_transcript([''en''])\n    data = transcript.fetch()\n    print(f''SUCCESS: Got {len(data)} transcript entries'')\n    print(f''First entry type: {type(data[0])}'')\n    print(f''First entry attributes: {dir(data[0])}'')\n    print(f''First entry: {data[0]}'')\n    \nexcept Exception as e:\n    print(f''ERROR: {e}'')\n    import traceback\n    traceback.print_exc()\")",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe -c \"\nfrom youtube_transcript_api import YouTubeTranscriptApi\ntry:\n    ytt_api = YouTubeTranscriptApi()\n    transcript_list = ytt_api.list(''xOO8Wt_i72s'')\n    \n    # Try to get English transcript\n    transcript = transcript_list.find_transcript([''en''])\n    data = transcript.fetch()\n    print(f''SUCCESS: Got {len(data)} transcript entries'')\n    \n    # Get full text correctly\n    full_text = '' ''.join([item.text for item in data])\n    print(f''SUCCESS: Full text length: {len(full_text)} characters'')\n    print(f''PREVIEW: {full_text[:200]}...'')\n    \n    # Test timestamped format\n    timestamped_sample = []\n    for i, item in enumerate(data[:3]):\n        minutes, seconds = divmod(int(item.start), 60)\n        timestamp = f''({minutes:02d}:{seconds:02d})''\n        timestamped_sample.append(f''{timestamp} {item.text}'')\n    \n    print(''TIMESTAMPED SAMPLE:'')\n    print('' ''.join(timestamped_sample))\n    \nexcept Exception as e:\n    print(f''ERROR: {e}'')\n    import traceback\n    traceback.print_exc()\")",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe youtube_research_automation.py https://www.youtube.com/watch?v=xOO8Wt_i72s)",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe main.py https://www.youtube.com/watch?v=xOO8Wt_i72s --transcript-only --config config/config.json)",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe main.py https://www.youtube.com/watch?v=xOO8Wt_i72s --transcript-only --config config/config_template.json)",
+      "Bash(python:*)",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe setup_example.py)",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe main.py --help)",
+      "Bash(/c/Users/Nelson/AppData/Local/Programs/Python/Python313/python.exe main.py https://www.youtube.com/watch?v=dQw4w9WgXcQ --transcript-only)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": [],
+    "additionalDirectories": [
+      "C:\\c\\Users\\$USER\\AppData\\Local\\Programs",
+      "C:\\c\\Nelson\\Cloude",
+      "C:\\Nelson\\Cloude",
+      "C:\\Nelson"
+    ]
+  }
+}

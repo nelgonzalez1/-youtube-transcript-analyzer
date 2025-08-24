@@ -1,0 +1,74 @@
+{
+  "processing": {
+    "batch_start": "Procesando lote {current} de {total}",
+    "video_start": "Procesando video: {url}",
+    "getting_transcript": "Obteniendo transcripción...",
+    "generating_summary": "Generando resumen con IA...",
+    "creating_documentation": "Creando documentación...",
+    "completed_successfully": "Completado exitosamente!",
+    "processing_completed": "Procesamiento completado!",
+    "successful_videos": "Videos exitosos: {count}",
+    "failed_videos": "Videos fallidos: {count}"
+  },
+  "errors": {
+    "video_info_failed": "No se pudo obtener info del video: {error}",
+    "openai_api_error": "Error en OpenAI API: {error}",
+    "unexpected_error": "Error inesperado: {error}",
+    "fatal_error": "Error fatal: {error}",
+    "no_transcript": "No se encontró transcripción disponible",
+    "openai_not_configured": "OpenAI API key no configurada"
+  },
+  "config": {
+    "google_services_not_configured": "Google Services no configurados (opcional)",
+    "openai_not_configured": "OpenAI API key no configurada. Algunas funciones no estarán disponibles."
+  },
+  "output": {
+    "title_prefix": "Video",
+    "executive_summary": "Resumen Ejecutivo",
+    "key_points": "Puntos Clave",
+    "tools_mentioned": "Herramientas Mencionadas",
+    "technical_concepts": "Conceptos Técnicos",
+    "best_practices": "Mejores Prácticas",
+    "code_examples": "Código y Ejemplos",
+    "resources": "Recursos y Links",
+    "important_quotes": "Citas Importantes",
+    "tags": "Tags",
+    "video_metadata": "Metadatos del Video",
+    "video_id": "Video ID",
+    "views": "Vistas",
+    "publish_date": "Fecha de Publicación",
+    "description": "Descripción",
+    "generated_by": "Generado automáticamente por YouTube Research Tool el {timestamp}",
+    "full_transcript": "Transcripción Completa",
+    "transcript_with_timestamps": "Transcripción con Marcas de Tiempo"
+  },
+  "index": {
+    "title": "Índice de Investigación - YouTube Research Tool",
+    "last_updated": "Última actualización",
+    "total_processed": "Total de videos procesados",
+    "failed_videos": "Videos fallidos",
+    "processed_videos": "Videos Procesados (Ordenados por Relevancia)",
+    "table_headers": {
+      "title": "Título",
+      "relevance": "Relevancia", 
+      "tags": "Tags",
+      "summary": "Resumen",
+      "local_file": "Archivo Local",
+      "google_drive": "Google Drive"
+    },
+    "common_tags": "Tags Más Comunes",
+    "tag_frequency": "Frecuencia",
+    "configuration_used": "Configuración Utilizada",
+    "focus_topics": "Topics de Enfoque",
+    "languages": "Idiomas",
+    "output_directory": "Directorio de Salida",
+    "google_drive": "Google Drive", 
+    "not_configured": "No configurado",
+    "videos_with_errors": "Videos con Errores ({count})",
+    "error_table_headers": {
+      "url": "URL",
+      "error": "Error",
+      "timestamp": "Timestamp"
+    }
+  }
+}
